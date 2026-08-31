@@ -81,6 +81,7 @@
   <img src="https://skillicons.dev/icons?i=bootstrap,html,css,nodejs,python,javascript,firebase,c,java,mysql,flask&theme=dark" alt="Tech stack" />
   <br/>
   <img src="https://skillicons.dev/icons?i=vscode,github,git,figma&theme=dark" alt="Tools" />
+  <img src="https://img.shields.io/badge/Fusion_360-1D1D1F?style=flat-square&logo=autodesk&logoColor=white&logoWidth=30" alt="Autodesk Fusion 360" />
 </div>
 
 <br/>
