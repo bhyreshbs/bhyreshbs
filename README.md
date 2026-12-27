@@ -1,85 +1,106 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg" />
-  <img src="header-light.svg" width="800" alt="Bhyresh B S, AI and Machine Learning Engineer, Bengaluru" />
-</picture>
-
-[Portfolio](https://bhyresh.me) &nbsp;·&nbsp;
-[Résumé](https://bhyresh.me/Resume.pdf) &nbsp;·&nbsp;
-[LinkedIn](https://www.linkedin.com/in/bhyresh-bs-1a1000380) &nbsp;·&nbsp;
-[Email](mailto:bhyreshbs926@gmail.com)
-
-</div>
-
-## About
-
-I build machine learning systems and the software around them, from low-light image restoration to cloud consoles that take plain English. I am a B.Tech student in Artificial Intelligence and Machine Learning at RV University, Bengaluru.
-
-- **Working on:** machine learning projects, mainly computer vision and LLM applications
-- **Learning:** Docker and Android Studio
-- **Ask me about:** web development, databases and Firebase
-- **Next goal:** ship more open-source projects and contribute to the community
-
-## Selected Work
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[Nivra](https://github.com/bhyreshbs/Nivra)** | Browser extension that restyles PDFs for comfortable reading without uploading or changing the file. Available for [Edge](https://microsoftedge.microsoft.com/addons/detail/kecobckfpgekkaempmadljlmfplkbalp) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/nivra-dark-mode-pdf-viewer/). | JavaScript |
-| **[LUMEN](https://github.com/bhyreshbs/LUMEN-LUMinance-Enhancement-Network)** | Restores low-light photographs, comparing Retinexformer with a tuned classical pipeline. Hackathon project. | Python, OpenCV |
-| **[TrustQA](https://github.com/bhyreshbs/TrustQA)** | Answers questions across PDFs, cites the page and quote, and says when the evidence is not there. | Python, FAISS, Ollama |
-| **[FraudMesh](https://github.com/bhyreshbs/Fraud-Mesh)** | Joins weak fraud, identity and device signals into one explainable case. Hackathon project. | Python |
-| **[PatentVision](https://github.com/bhyreshbs/patent-vision)** | Turns product photographs into patent-style outline drawings. [Live demo](https://patent-vision.vercel.app). | FastAPI, OpenCV, Next.js |
-| **[COMS](https://github.com/bhyreshbs/COMS---Cloud-Orchestrator-and-Management-System)** | Provisions AWS resources from plain English, with policy checks and approvals. [Live demo](https://coas.onrender.com). | Python, Groq, boto3 |
-| **[Noti-Files](https://github.com/bhyreshbs/Noti-Files)** | Windows tray app that notifies you when files are saved, renamed, moved or downloaded. | C#, .NET |
-
-<p align="right"><a href="https://github.com/bhyreshbs?tab=repositories">All repositories</a></p>
-
-## Technical Skills
-
-| Area | Technologies |
-| :-- | :-- |
-| **Languages** | Python, C, C++, C#, Java, Kotlin, JavaScript, TypeScript, HTML, CSS |
-| **Machine learning** | TensorFlow, OpenCV, FAISS |
-| **Web** | React, Next.js, Node.js, Flask, FastAPI, Tailwind CSS, Bootstrap |
-| **Data and cloud** | PostgreSQL, MySQL, SQLite, MongoDB, Firebase, Supabase, AWS |
-| **Tools** | Git, GitHub, VS Code, Figma, Autodesk Fusion 360 |
-
-## GitHub Activity
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=220&section=header&text=Bhyresh%20B%20S&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20and%20Machine%20Learning%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Bhyresh B S, AI and Machine Learning Engineer" />
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhyreshbs&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhyreshbs&theme=github" alt="GitHub statistics for bhyreshbs" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhyreshbs&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhyreshbs&theme=github" alt="Top languages by repository" />
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=640&height=50&lines=%24+restoring+low-light+images;%24+provisioning+AWS+in+plain+English;%24+building+local-first+tools;%24+git+push+origin+main" alt="Restoring low-light images, provisioning AWS in plain English, building local-first tools" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bhyreshbs&hide_border=true&hide_total_contributions=true&disable_animations=true&background=00000000&stroke=30363D&ring=C2A565&fire=C2A565&currStreakNum=E6E1D6&currStreakLabel=C2A565&sideNums=E6E1D6&sideLabels=A9B1BA&dates=8B949E" />
-  <img src="https://streak-stats.demolab.com?user=bhyreshbs&hide_border=true&hide_total_contributions=true&disable_animations=true&background=00000000&stroke=D0D7DE&ring=9A7B3F&fire=9A7B3F&currStreakNum=1F3A5F&currStreakLabel=1F3A5F&sideNums=1F3A5F&sideLabels=4A5560&dates=6E7781" alt="GitHub contribution streak" />
-</picture>
+<a href="https://bhyresh.me"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://bhyresh.me/Resume.pdf"><img src="https://img.shields.io/badge/Resume-6D28D9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+<a href="https://www.linkedin.com/in/bhyresh-bs-1a1000380"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:bhyreshbs926@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=bhyreshbs&style=for-the-badge&color=7C3AED" alt="Profile views" />
 
 </div>
 
-## Contribution Graph
+## 👨‍💻 About Me
+
+```python
+class BhyreshBS:
+    role      = "AI & Machine Learning Engineer"
+    location  = "Bengaluru, India"
+    education = "B.Tech, AI & ML @ RV University"
+
+    working_on   = ["computer vision", "LLM applications"]
+    learning     = ["Docker", "Android Studio"]
+    ask_me_about = ["web development", "databases", "Firebase"]
+
+    email = "bhyreshbs926@gmail.com"
+```
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Nivra](https://github.com/bhyreshbs/Nivra)
+
+Browser extension that gives PDFs dark mode, sepia, high contrast and custom colours. Files stay on your device and are never modified.
+
+**`JavaScript`** **`Browser Extension`**
+
+[Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kecobckfpgekkaempmadljlmfplkbalp) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/nivra-dark-mode-pdf-viewer/)
+
+</td>
+<td width="50%" valign="top">
+
+### [LUMEN](https://github.com/bhyreshbs/LUMEN-LUMinance-Enhancement-Network)
+
+Low-light image restoration that pairs the Retinexformer model with a tuned classical pipeline. Reaches 25.15 dB PSNR on the LOL-v1 eval15 set.
+
+**`Python`** **`PyTorch`** **`OpenCV`** **`FastAPI`**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [COMS](https://github.com/bhyreshbs/COMS---Cloud-Orchestrator-and-Management-System)
+
+Cloud console that provisions AWS resources from plain English, with role checks, risk-based approvals and a full audit log.
+
+**`FastAPI`** **`React`** **`Groq`** **`boto3`** **`Firebase`**
+
+[Live demo](https://coas.onrender.com)
+
+</td>
+<td width="50%" valign="top">
+
+### [Noti-Files](https://github.com/bhyreshbs/Noti-Files)
+
+Windows tray app that watches your folders and notifies you when a file is saved, renamed, moved or downloaded. Works fully offline.
+
+**`C#`** **`.NET 8`** **`Windows`**
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhyreshbs&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhyreshbs&theme=github" alt="Contributions by bhyreshbs over the last year" />
-</picture>
-
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,cs,java,kotlin,js,ts,html,css&perline=10" alt="Python, C++, C, C#, Java, Kotlin, JavaScript, TypeScript, HTML, CSS" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask,react,nextjs,nodejs,tailwind,bootstrap&perline=10" alt="PyTorch, TensorFlow, OpenCV, FastAPI, Flask, React, Next.js, Node.js, Tailwind CSS, Bootstrap" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,firebase,supabase,aws,git,vscode,figma&perline=10" alt="PostgreSQL, MySQL, SQLite, MongoDB, Firebase, Supabase, AWS, Git, VS Code, Figma" />
 </div>
 
-## Contact
+## 📊 GitHub Stats
 
-The best way to reach me is by email at **[bhyreshbs926@gmail.com](mailto:bhyreshbs926@gmail.com)**. I am also on [LinkedIn](https://www.linkedin.com/in/bhyresh-bs-1a1000380).
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhyreshbs&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhyreshbs&theme=tokyonight" alt="Top languages by repository" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=bhyreshbs&theme=tokyonight&hide_border=true&hide_total_contributions=true&disable_animations=true" alt="GitHub streak" />
+</div>
 
----
+## 📈 Contribution Graph
 
-<p align="center"><em>In 1947, engineers on the Harvard Mark II taped a moth into their logbook and noted the “first actual case of bug being found.”</em></p>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhyreshbs&theme=tokyonight" alt="Contributions over the last year" />
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=130&section=footer" width="100%" alt="" />
