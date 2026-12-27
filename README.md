@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <img src="assets/header-light.svg" width="800" alt="Bhyresh B S, AI and Machine Learning Engineer, Bengaluru" />
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg" />
+  <img src="header-light.svg" width="800" alt="Bhyresh B S, AI and Machine Learning Engineer, Bengaluru" />
 </picture>
 
 [Portfolio](https://bhyresh.me) &nbsp;·&nbsp;
