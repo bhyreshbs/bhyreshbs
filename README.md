@@ -78,13 +78,33 @@ Windows tray app that watches your folders and notifies you when a file is saved
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,cs,java,kotlin,js,ts,html,css&perline=10" alt="Python, C++, C, C#, Java, Kotlin, JavaScript, TypeScript, HTML, CSS" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask,react,nextjs,nodejs,tailwind,bootstrap&perline=10" alt="PyTorch, TensorFlow, OpenCV, FastAPI, Flask, React, Next.js, Node.js, Tailwind CSS, Bootstrap" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,firebase,supabase,aws,git,vscode,figma&perline=10" alt="PostgreSQL, MySQL, SQLite, MongoDB, Firebase, Supabase, AWS, Git, VS Code, Figma" />
-</div>
+<table align="center">
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,kotlin,js,ts&perline=10" alt="Python, C, C++, C#, Java, Kotlin, JavaScript, TypeScript" /></td>
+</tr>
+<tr>
+<td><b>AI and Vision</b></td>
+<td><img src="https://skillicons.dev/icons?i=pytorch,opencv&perline=10" alt="PyTorch, OpenCV" /></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&perline=10" alt="HTML, CSS, React, Next.js, Tailwind CSS, Bootstrap" /></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs&perline=10" alt="FastAPI, Flask, Node.js" /></td>
+</tr>
+<tr>
+<td><b>Data and Cloud</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,firebase,supabase,aws&perline=10" alt="PostgreSQL, MySQL, SQLite, MongoDB, Firebase, Supabase, AWS" /></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=10" alt="Git, GitHub, VS Code, Figma" />
+<img src="https://img.shields.io/badge/Fusion_360-242938?style=for-the-badge&logo=autodesk&logoColor=white" height="48" alt="Autodesk Fusion 360" /></td>
+</tr>
+</table>
 
 ## 📊 GitHub Stats
 
